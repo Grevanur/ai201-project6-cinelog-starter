@@ -31,7 +31,9 @@ I used Claude throughout this project for orientation and pair-programming: to u
 **How I verified no conflict remains:** `pytest tests/ -v` passes (10/10) post-rebase, confirming the UUID-based watchlist code works end to end. `git log --oneline origin/main..HEAD` shows only my own commits with no merge commits.
 
 **Screenshot of `git log --oneline`:**
-<!-- Paste your screenshot here before submitting, after Milestone 4's rebase -->
+
+![git log --oneline showing conventional commits with no merge commits](docs/commit-history.png)
+
 
 ---
 
